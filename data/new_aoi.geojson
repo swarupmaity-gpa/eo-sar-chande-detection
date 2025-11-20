@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "D:\\NHAI\\Dec_2024\\AutoProcessing\\eo-sar-chande-detection\\data\\new_aoi.geojson",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3857" } },
+"features": [
+{ "type": "Feature", "properties": { "PERIMETER": "6.939 km", "ENCLOSED_AREA": "2.916 sq km" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 9609188.749270057305694, 2586458.253022122662514 ], [ 9609188.749270057305694, 2586458.253022132441401 ], [ 9611262.67230698466301, 2587114.289901160169393 ], [ 9611664.759426388889551, 2585548.266383477021009 ], [ 9610479.660548143088818, 2584638.279744823463261 ], [ 9609188.749270057305694, 2586458.253022122662514 ] ] ] } }
+]
+}
